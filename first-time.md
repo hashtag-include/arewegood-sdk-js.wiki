@@ -1,4 +1,4 @@
-Hey There, using arewegood in js to augment your app's logging functionality is really easy. Here's how:  
+Hey there, using arewegood in js to augment your app's logging functionality is really easy. Here's how:  
 
 __Installation:__  
 To get the arewegood sdk, simply: `npm install arewegood`. Even though we're using npm, if you really want arewegood for non-node applications, you can use [browserify](http://browserify.org/) to generate a compatible bundle.
