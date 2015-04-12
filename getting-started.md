@@ -1,1 +1,1 @@
-follow the same instructions @ [hashtag-include/arewegood-proxy/wiki/getting-started](https://github.com/hashtag-include/arewegood-proxy/wiki/getting-started) to build, and then consume the sdk!
+follow the same instructions @ [hashtag-include/arewegood-proxy/wiki/getting-started](https://github.com/hashtag-include/arewegood-proxy/wiki/getting-started) to build, and then read [first time](./first-time) to learn how to configure and consume the sdk
