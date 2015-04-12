@@ -8,3 +8,6 @@ Once you've got the sdk, to configure it, and use it in your app, you can just: 
 
 __Usage:__  
 This part's even easier. Once you've configured the sdk, you've got your `awg` variable set. This supports the full [awg api](./api), as methods. We also provide a function property, `uncaughtHandler` which will automagically log any uncaught exceptions, if you mount it as such: `process.on('uncaughtException', awg.uncaughtHandler)`. Bam, making lives easier.
+
+__Basic examples:__  
+See https://github.com/hashtag-include/arewegood-sdk-js/blob/master/mocks
